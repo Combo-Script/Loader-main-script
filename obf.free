@@ -1,0 +1,5 @@
+if game.PlaceId == 75616037906915 then -- Projeto Remasterizado
+    loadstring(game:HttpGet("https://combo-hub-script-main.loadder.workers.dev"))()
+elseif game.PlaceId == 10260193230 then -- Mema Sea
+    loadstring(game:HttpGet("https://combo-script-meme-sea.loadder.workers.dev"))()
+end
